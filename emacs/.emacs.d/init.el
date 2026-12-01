@@ -33,6 +33,11 @@
     sbt-mode
     exec-path-from-shell))
 
+;; prot standard themes are on ELPA
+(setq package-pinned-packages
+      '((standard-themes . "gnu")
+        (modus-themes    . "gnu")))
+
 ;; install any missing packages
 (dolist (pkg my-packages)
   (unless (package-installed-p pkg)
@@ -52,13 +57,12 @@
 (setq-default truncate-lines t)
 (setq resize-mini-windows nil)
 (setq eldoc-echo-area-use-multiline-p t)
-;; (setq eldoc-documentation-strategy #'eldoc-documentation-compose-eagerly)
-(load-theme 'modus-vivendi :no-confirm)
 (pixel-scroll-precision-mode 1)
 (setq mac-option-modifier 'meta
       mac-command-modifier 'super)
 (setq display-line-numbers-type 'relative)
 (global-display-line-numbers-mode 1)
+(load-theme 'standard-dark t)
 
 ;; evil-mode
 ;; (evil-mode)
@@ -138,7 +142,8 @@
  '(package-selected-packages
    '(cider company dap-mode dash doom-modeline exec-path-from-shell
 	   flycheck geiser geiser-chicken geiser-guile go-mode ivy
-	   magit paredit sbt-mode scala-mode typescript-mode)))
+	   magit paredit sbt-mode scala-mode standard-themes
+	   typescript-mode)))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.

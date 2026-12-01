@@ -4,5 +4,8 @@
   "defaultModel": "grok-4.7",
   "enableInstallTelemetry": false,
   "tuiMode": "fullscreen",
-  "theme": "system"
+  "theme": "system",
+  "packages": [
+    "npm:@superwhisper/pi"
+  ]
 }
