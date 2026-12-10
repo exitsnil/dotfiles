@@ -7,7 +7,7 @@ RESET='\[\033[0m\]'
 
 export PS1="${GREEN}\u${RESET}@${BLUE}\h${RESET} \w $ "
 
-export EDITOR="emacs -nw"
+export EDITOR="code -w"
 
 export PKG_CONFIG_PATH="$PKG_CONFIG_PATH:/usr/lib/pkgconfig"
 
@@ -28,7 +28,6 @@ alias grep='grep --color=auto'
 
 # initialize bash completions
 [[ -r "/opt/homebrew/etc/profile.d/bash_completion.sh" ]] && . "/opt/homebrew/etc/profile.d/bash_completion.sh"
-[[ -r "$HOME/.grok/completions/bash/grok.bash" ]] && source "$HOME/.grok/completions/bash/grok.bash"
 
 [[ -r "$HOME/.local/share/bash-completion/completions/poetry.bash" ]] && source $HOME/.local/share/bash-completion/completions/poetry.bash
 
@@ -47,3 +46,8 @@ eval "$(/Users/adam/.local/bin/mise activate bash)"
 
 # setup perlbrew
 source ~/perl5/perlbrew/etc/bashrc
+
+# check if we are using Rex
+if [ -n "$REX_BIN_DIR" ]; then
+  export PATH="$REX_BIN_DIR:$PATH"
+fi

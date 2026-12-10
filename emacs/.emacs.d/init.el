@@ -31,7 +31,8 @@
     typescript-mode
     scala-mode
     sbt-mode
-    exec-path-from-shell))
+    exec-path-from-shell
+    markdown-mode))
 
 ;; prot standard themes are on ELPA
 (setq package-pinned-packages
@@ -132,6 +133,9 @@
 ;; setup $PATH and $MANPATH
 (when (memq window-system '(mac ns x pgtk))
   (exec-path-from-shell-initialize))
+
+;; tell eglot to use markdown mode
+(setq eglot-documentation-renderer 'gfm-view-mode)
 
 (custom-set-variables
  ;; custom-set-variables was added by Custom.

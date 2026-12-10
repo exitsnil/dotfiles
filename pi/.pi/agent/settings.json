@@ -1,11 +1,29 @@
 {
-  "lastChangelogVersion": "1.4.0",
-  "defaultProvider": "xai",
-  "defaultModel": "grok-4.7",
+  "lastChangelogVersion": "1.10.0",
+  "defaultProvider": "llama.cpp",
+  "defaultModel": "ggml-org/Qwen4-35B-A3B-GGUF:Q4_K_M",
   "enableInstallTelemetry": false,
   "tuiMode": "fullscreen",
   "theme": "system",
   "packages": [
-    "npm:@superwhisper/pi"
-  ]
+    "npm:@superwhisper/pi",
+    "npm:pi-subagents",
+    "npm:pi-lens"
+  ],
+  "skills": [
+    "skills/superwhisper-meetings"
+  ],
+  "showHardwareCursor": true,
+  "editorPaddingX": 1,
+  "outputPad": 1,
+  "hideThinkingBlock": false,
+  "markdown": {
+    "mermaid": "streaming"
+  },
+  "collapseChangelog": true,
+  "quietStartup": false,
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
+    "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.6.1"
+  }
 }
