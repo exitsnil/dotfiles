@@ -1,0 +1,15 @@
+{
+  "providers": {
+    "ollama": {
+      "baseUrl": "http://localhost:9931/v1",
+      "api": "openai-completions",
+      "apiKey": "nil",
+      "models": [
+        {
+          "id": "ggml-org/Qwen3.8-27B-GGUF:Q8_0",
+	  "id": "ggml-org/Qwen4-35B-A3B-GGUF:Q4_K_M"
+        }
+      ]
+    }
+  }
+}

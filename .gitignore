@@ -56,3 +56,4 @@ opencode/.config/opencode/*
 # pi coding agent
 pi/.pi/agent/*
 !pi/.pi/agent/settings.json
+!pi/.pi/agent/models.json
