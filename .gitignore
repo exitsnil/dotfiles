@@ -57,3 +57,5 @@ opencode/.config/opencode/*
 pi/.pi/agent/*
 !pi/.pi/agent/settings.json
 !pi/.pi/agent/models.json
+pi/.pi-lens/*
+!pi/.pi-lens/config.json
