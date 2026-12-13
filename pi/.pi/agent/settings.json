@@ -7,5 +7,14 @@
   "theme": "system",
   "packages": [
     "npm:@superwhisper/pi"
-  ]
+  ],
+  "showHardwareCursor": true,
+  "editorPaddingX": 0,
+  "outputPad": 1,
+  "hideThinkingBlock": true,
+  "markdown": {
+    "mermaid": "streaming"
+  },
+  "collapseChangelog": true,
+  "quietStartup": true
 }
