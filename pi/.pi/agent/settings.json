@@ -10,6 +10,9 @@
     "npm:pi-subagents",
     "npm:pi-lens"
   ],
+  "skills": [
+    "skills/superwhisper-meetings"
+  ],
   "showHardwareCursor": true,
   "editorPaddingX": 1,
   "outputPad": 1,
