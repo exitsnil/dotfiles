@@ -16,7 +16,7 @@
   "showHardwareCursor": true,
   "editorPaddingX": 1,
   "outputPad": 1,
-  "hideThinkingBlock": true,
+  "hideThinkingBlock": false,
   "markdown": {
     "mermaid": "streaming"
   },
