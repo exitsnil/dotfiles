@@ -1,5 +1,8 @@
 {
-  "tools": {
-    "lazy": "auto"
-  }
+	"tools": {
+		"lazy": "auto"
+	},
+	"widget": {
+		"visible": false
+	}
 }

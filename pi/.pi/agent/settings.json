@@ -11,14 +11,14 @@
     "npm:pi-lens"
   ],
   "showHardwareCursor": true,
-  "editorPaddingX": 0,
+  "editorPaddingX": 1,
   "outputPad": 1,
   "hideThinkingBlock": true,
   "markdown": {
     "mermaid": "streaming"
   },
   "collapseChangelog": true,
-  "quietStartup": true,
+  "quietStartup": false,
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
     "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.6.1"
