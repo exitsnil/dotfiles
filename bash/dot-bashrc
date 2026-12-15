@@ -47,3 +47,8 @@ eval "$(/Users/adam/.local/bin/mise activate bash)"
 
 # setup perlbrew
 source ~/perl5/perlbrew/etc/bashrc
+
+# check if we are using Rex
+if [ -n "$REX_BIN_DIR" ]; then
+  export PATH="$REX_BIN_DIR:$PATH"
+fi
