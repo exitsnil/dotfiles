@@ -1,0 +1,5 @@
+enable_telemetry = false
+worktree_limit = 15
+auto_worktree = true
+theme = "auto"
+active_model = "mistral-5-0-flash"

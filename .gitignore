@@ -62,3 +62,7 @@ pi/.pi/agent/*
 !pi/.pi/agent/skills
 pi/.pi-lens/*
 !pi/.pi-lens/config.json
+
+# mistral vibe coding agent
+vibe/.vibe/*
+!vibe/.vibe/config.toml
