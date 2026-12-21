@@ -29,8 +29,6 @@ alias grep='grep --color=auto'
 # initialize bash completions
 [[ -r "/opt/homebrew/etc/profile.d/bash_completion.sh" ]] && . "/opt/homebrew/etc/profile.d/bash_completion.sh"
 
-[[ -r "$HOME/.local/share/bash-completion/completions/poetry.bash" ]] && source $HOME/.local/share/bash-completion/completions/poetry.bash
-
 # perl stuff
 # PERL5LIB="~/perl5/lib/perl5${PERL5LIB:+:${PERL5LIB}}"; export PERL5LIB;
 # PERL_LOCAL_LIB_ROOT="~/perl5${PERL_LOCAL_LIB_ROOT:+:${PERL_LOCAL_LIB_ROOT}}"; export PERL_LOCAL_LIB_ROOT;
