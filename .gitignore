@@ -66,3 +66,7 @@ pi/.pi-lens/*
 # mistral vibe coding agent
 vibe/.vibe/*
 !vibe/.vibe/config.toml
+
+# muse code coding agent
+muse/.config/muse/*
+!muse/.config/muse/settings.json
